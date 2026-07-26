@@ -96,11 +96,13 @@
       x-data="portfolioApp()" 
       x-init="initApp()">
 
-    <!-- Ambient Lighting Effects -->
-    <div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-indigo-600 rounded-full glow-blob"></div>
-    <div class="absolute top-[20%] right-[-10%] w-[45vw] h-[45vw] bg-cyan-600 rounded-full glow-blob"></div>
-    <div class="absolute bottom-[20%] left-[-5%] w-[40vw] h-[40vw] bg-purple-600 rounded-full glow-blob"></div>
-    <div class="absolute bottom-[-10%] right-[10%] w-[50vw] h-[50vw] bg-blue-600 rounded-full glow-blob"></div>
+    <!-- Ambient Background Glows wrapper (bounds overflows) -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none z-0">
+        <div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-indigo-600 rounded-full glow-blob"></div>
+        <div class="absolute top-[20%] right-[-10%] w-[45vw] h-[45vw] bg-cyan-600 rounded-full glow-blob"></div>
+        <div class="absolute bottom-[20%] left-[-5%] w-[40vw] h-[40vw] bg-purple-600 rounded-full glow-blob"></div>
+        <div class="absolute bottom-[-10%] right-[10%] w-[50vw] h-[50vw] bg-blue-600 rounded-full glow-blob"></div>
+    </div>
 
     <!-- Navigation Header -->
     <header class="sticky top-0 z-40 w-full border-b border-slate-800/60 bg-slate-950/75 backdrop-blur-md">
