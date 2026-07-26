@@ -129,6 +129,7 @@
                 <a href="#projects" class="hover:text-cyan-400 transition-colors">Our Work</a>
                 <a href="#stats" class="hover:text-cyan-400 transition-colors">Metrics</a>
                 <a href="#team" class="hover:text-cyan-400 transition-colors">Our Team</a>
+                <a href="#faq" class="hover:text-cyan-400 transition-colors">FAQ</a>
                 <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
             </nav>
 
@@ -340,6 +341,81 @@
                     </a>
                 </div>
             </template>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-28 scroll-mt-24" x-data="{ activeFaq: null }">
+        <!-- Section Title -->
+        <div class="text-center mb-16">
+            <span class="text-xs font-bold uppercase tracking-widest text-cyan-400">Common Questions</span>
+            <h2 class="text-3xl sm:text-5xl font-black text-white mt-2 mb-4">Frequently Asked Questions</h2>
+            <p class="text-slate-400 max-w-2xl mx-auto">
+                Everything you need to know about our engineering standards, delivery timelines, pricing structure, and how we operate.
+            </p>
+        </div>
+
+        <!-- FAQ Items -->
+        <div class="space-y-4">
+            <!-- FAQ 1 -->
+            <div class="bg-gradient-to-b from-slate-900/60 to-slate-950/80 border border-slate-850 rounded-2xl overflow-hidden backdrop-blur-sm transition-all duration-300">
+                <button @click="activeFaq === 1 ? activeFaq = null : activeFaq = 1"
+                        class="w-full text-left p-6 flex justify-between items-center text-white focus:outline-none group">
+                    <span class="font-extrabold text-base sm:text-lg group-hover:text-cyan-400 transition-colors">How does your pricing and billing structure work?</span>
+                    <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300 shrink-0 ml-4"
+                         :class="activeFaq === 1 ? 'rotate-180 text-cyan-400' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+                <div x-show="activeFaq === 1" x-transition class="px-6 pb-6 text-sm sm:text-base text-slate-400 leading-relaxed border-t border-slate-850 pt-4">
+                    Our customized project builds generally start from $1,000. We bill based on milestone milestones (e.g., 30% kickoff, 40% initial review, 30% final sign-off & launch) ensuring full alignment and complete security over development pipelines.
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="bg-gradient-to-b from-slate-900/60 to-slate-950/80 border border-slate-850 rounded-2xl overflow-hidden backdrop-blur-sm transition-all duration-300">
+                <button @click="activeFaq === 2 ? activeFaq = null : activeFaq = 2"
+                        class="w-full text-left p-6 flex justify-between items-center text-white focus:outline-none group">
+                    <span class="font-extrabold text-base sm:text-lg group-hover:text-cyan-400 transition-colors">What technical stack do you specialize in?</span>
+                    <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300 shrink-0 ml-4"
+                         :class="activeFaq === 2 ? 'rotate-180 text-cyan-400' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+                <div x-show="activeFaq === 2" x-transition class="px-6 pb-6 text-sm sm:text-base text-slate-400 leading-relaxed border-t border-slate-850 pt-4">
+                    We specialize in modern high-performance frameworks including React.js, Next.js, Vue.js, Tailwind CSS, Svelte, custom Node.js/FastAPI microservices, high-availability relational/NoSQL databases, and cloud hosting stacks.
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="bg-gradient-to-b from-slate-900/60 to-slate-950/80 border border-slate-850 rounded-2xl overflow-hidden backdrop-blur-sm transition-all duration-300">
+                <button @click="activeFaq === 3 ? activeFaq = null : activeFaq = 3"
+                        class="w-full text-left p-6 flex justify-between items-center text-white focus:outline-none group">
+                    <span class="font-extrabold text-base sm:text-lg group-hover:text-cyan-400 transition-colors">Can you build and deliver within tight deadlines?</span>
+                    <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300 shrink-0 ml-4"
+                         :class="activeFaq === 3 ? 'rotate-180 text-cyan-400' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+                <div x-show="activeFaq === 3" x-transition class="px-6 pb-6 text-sm sm:text-base text-slate-400 leading-relaxed border-t border-slate-850 pt-4">
+                    Yes. We proud ourselves on maintain a 100% on-time delivery rate. We scope requirements carefully with our lightweight JSON-based rapid prototyping frameworks to deliver your products swiftly without compromising maintainability.
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="bg-gradient-to-b from-slate-900/60 to-slate-950/80 border border-slate-850 rounded-2xl overflow-hidden backdrop-blur-sm transition-all duration-300">
+                <button @click="activeFaq === 4 ? activeFaq = null : activeFaq = 4"
+                        class="w-full text-left p-6 flex justify-between items-center text-white focus:outline-none group">
+                    <span class="font-extrabold text-base sm:text-lg group-hover:text-cyan-400 transition-colors">Do you provide ongoing technical support after launch?</span>
+                    <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-300 shrink-0 ml-4"
+                         :class="activeFaq === 4 ? 'rotate-180 text-cyan-400' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+                <div x-show="activeFaq === 4" x-transition class="px-6 pb-6 text-sm sm:text-base text-slate-400 leading-relaxed border-t border-slate-850 pt-4">
+                    Absolutely. Every platform launch includes a standard 30-day post-launch critical maintenance warranty at no additional cost. We also offer dedicated ongoing SLA agreements to handle security updates, content updates, and server scaling.
+                </div>
+            </div>
         </div>
     </section>
 
