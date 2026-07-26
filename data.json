@@ -1,0 +1,125 @@
+{
+  "members": [
+    {
+      "name": "Jarir Ahmed",
+      "role": "Co-Founder / Core Software Engineer",
+      "image": "assets/images/jarir.jpg",
+      "whatsapp": "https://wa.me/8801615406040",
+      "phone": "+8801615406040",
+      "bio": "Expert full-stack engineer specialized in high-performance system architectures, game engines, and scalable backend platforms. Passionate about bringing next-generation web technologies into active development."
+    },
+    {
+      "name": "Tasnia Onty",
+      "role": "Co-Founder / Core Software Engineer",
+      "image": "assets/images/tasnia.jpg",
+      "whatsapp": "https://wa.me/8801805109414",
+      "phone": "+8801805109414",
+      "bio": "Frontend architect with a focus on immersive UX design, mobile interfaces, and fluid web experiences. Translates complex design specifications into lightning-fast, production-ready frontend layers."
+    },
+    {
+      "name": "Sazid Rana",
+      "role": "Co-Founder / Core Software Engineer",
+      "image": "assets/images/sazid.jpg",
+      "whatsapp": "https://wa.me/8801721886307",
+      "phone": "+8801721886307",
+      "bio": "Full-stack developer specialized in cloud infrastructure, custom database schema designs, and high-conversion e-commerce funnels. Ensures robust deployments and high-availability operations."
+    }
+  ],
+  "categories": [
+    { "id": "all", "name": "All Projects" },
+    { "id": "ecommerce", "name": "E-Commerce" },
+    { "id": "metaverse", "name": "Virtual Metaverses & Gaming" },
+    { "id": "media", "name": "Media & Entertainment" },
+    { "id": "saas", "name": "SaaS & Corporate" }
+  ],
+  "projects": [
+    {
+      "id": "secondlife",
+      "title": "Second Life Metaverse Portal",
+      "category": "metaverse",
+      "shortDescription": "Full metaverse onboarding portal and virtual marketplace interface bringing the 3D metaverse experience to millions of global users.",
+      "client": "Linden Lab",
+      "duration": "10 Months",
+      "stack": ["React.js", "jQuery", "Tailwind CSS", "C++ Engine Core", "AWS S3"],
+      "liveUrl": "https://www.secondlife.com",
+      "image": "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Interactive virtual metaverse onboarding with optimized client-side installers.",
+        "Fully-featured Virtual Marketplace supporting secure economy discovery and product purchases.",
+        "High-performance global localization covering English, Español, Portuguese, French, and German.",
+        "Extremely reliable and secure global login and subscription management funnel."
+      ],
+      "challenge": "Rebuilding a complex, high-traffic system that bridges legacy server-side microservices with a modernized web layer capable of handling massive spikes in multiplayer concurrency.",
+      "result": "Created a high-converting, localized landing pipeline and metaverse marketplace that significantly boosted active monthly user registration and decreased bounce rate by 24%."
+    },
+    {
+      "id": "allbirds",
+      "title": "Allbirds D2C Experience",
+      "category": "ecommerce",
+      "shortDescription": "Highly interactive, storytelling-first direct-to-consumer digital commerce engine focused on sustainability, luxury comfort, and clean design.",
+      "client": "Allbirds Inc.",
+      "duration": "6 Months",
+      "stack": ["Vue.js", "Tailwind CSS", "Shopify Plus", "FastAPI", "GraphQL"],
+      "liveUrl": "https://www.allbirds.com",
+      "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Sustainability-led dynamic storytelling banners explaining material provenance (Merino Wool, Eucalyptus).",
+        "Lightning-fast collections pagination, infinite browsing, and instant smart search filters.",
+        "Optimized dynamic Slide-out Cart with multi-currency triggers and automated discount bundles.",
+        "Minimalist aesthetic design yielding extremely responsive layout across all standard device viewports."
+      ],
+      "challenge": "Blending highly asset-heavy immersive video features with premium e-commerce transactions without hurting page performance metrics.",
+      "result": "Engineered a flawless D2C channel with high Core Web Vitals (90+ score), driving a 15% improvement in shopping cart conversion rate."
+    },
+    {
+      "id": "casper",
+      "title": "Casper Sleep Commerce Engine",
+      "category": "ecommerce",
+      "shortDescription": "High-availability, clean-converting sleep products commerce ecosystem featuring interactive mattress configuration guides and localized retail discovery.",
+      "client": "Casper Sleep Inc.",
+      "duration": "8 Months",
+      "stack": ["Shopify Engine", "Liquid", "React.js", "Node.js", "MongoDB"],
+      "liveUrl": "https://www.casper.com",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Dynamic mattress selector tool guiding users dynamically to the perfect sleep bundle.",
+        "Custom checkout and promotional financing API systems (Affirm, Splitit integrations).",
+        "Geolocated local store discovery layout matching physical inventories with online orders.",
+        "A/B-tested high-performance product detail pages (PDPs) with social proof sliders."
+      ],
+      "challenge": "Synchronizing real-time inventory from nationwide brick-and-mortar storefronts with digital shop systems during high-frequency holiday promotional sales.",
+      "result": "Successfully launched a robust sleep platform handling 50k+ daily transactions with automated shipping dispatch rules."
+    },
+    {
+      "id": "buzzfeed",
+      "title": "BuzzFeed Viral News Portal",
+      "category": "media",
+      "shortDescription": "Extremely high-throughput digital publisher platform facilitating rapid story indexing, live quizzes, and real-time social reactions.",
+      "client": "BuzzFeed Inc.",
+      "duration": "12 Months",
+      "stack": ["Next.js", "Svelte", "Node.js Microservices", "Redis Cache", "PostgreSQL"],
+      "liveUrl": "https://www.buzzfeed.com",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+      "features": [
+        "Interactive Quiz Builder Engine with instant responsive score evaluations.",
+        "High-performance reaction engines (LOL, Win, Omfg) updating user-engagement counters in real time.",
+        "Ultra-efficient Server-Side Rendering (SSR) via Next.js minimizing Time-to-First-Byte (TTFB).",
+        "Intelligent related-article recirculation widgets powered by contextual graph algorithms."
+      ],
+      "challenge": "Handling extreme traffic spikes (millions of concurrent users) during viral news trends without crashing databases.",
+      "result": "Engineered a multi-tier Svelte/Redis integration ensuring content and quiz delivery remains sub-second even during extreme user surges."
+    }
+  ],
+  "stats": [
+    { "value": "22+", "label": "Shipped Projects" },
+    { "value": "8+", "label": "Countries Served" },
+    { "value": "5+", "label": "Years Active" },
+    { "value": "100%", "label": "On-Time Delivery" }
+  ],
+  "logoTicker": [
+    "SecondLife", "Allbirds", "Casper", "BuzzFeed", "Linden Labs", "Shopify Plus", "React Native", "Next.js"
+  ],
+  "techTicker": [
+    "Web Development", "Virtual Metaverses", "Game Engineering", "SaaS Systems", "E-Commerce", "AI Integration", "High-Performance Databases", "Cloud Infrastructure"
+  ]
+}
